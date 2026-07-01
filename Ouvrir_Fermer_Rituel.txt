@@ -1,0 +1,10 @@
+Rappel ouvrir un .venv rapide et le fermer.
+Rappel lancer jupyter et le fermer. 
+
+
+- Ouvrir un terminal dans titanic_analyse et activer le venv avec .\.venv\Scripts\activate (voir (.venv) au début).
+- Lancer Jupyter avec jupyter notebook pour ouvrir la page Home dans le navigateur.
+- Cliquer sur titanic_analyse.ipynb pour reprendre le travail sur le Titanic.
+
+- En fin de session : Save --> File → Close and Shut Down Notebook…, puis bouton Quit sur la page Home, puis Ctrl + C dans le terminal.
+
