@@ -27,7 +27,7 @@ Objectif : comprendre les facteurs qui influencent la survie des passagers.
 ## Comment lancer le projet
 ```bash
 # Cloner le repo
-git clone https://github.com/ton_pseudo/titanic_analyse
+git clone https://github.com/ishief/titanic_analyse
 
 # Activer le venv et installer les dépendances
 pip install pandas matplotlib jupyter

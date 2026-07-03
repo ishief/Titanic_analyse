@@ -1,0 +1,8 @@
+# Fichiers Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environnement virtuel
+venv/
+env/
